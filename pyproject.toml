@@ -1,0 +1,19 @@
+[build-system]
+requires      = ['setuptools']
+build-backend = 'setuptools.build_meta'
+
+[project]
+name            = 'vistom'
+version         = '0.1.0'
+authors         = [{name='Anna Sekuła'}]
+description     = 'Convert tomograms into an input file for Mol* Viewer.'
+requires-python = '>=3.12,<3.13'
+dependencies    = ['ciftools', 'mrcfile', 'numpy', 'scipy', 'molviewspec',
+                   'prody', 'starfile', 'volsegtools']
+classifiers     = ['Programming Language :: Python :: 3',
+                   'Operating System :: Unix']
+license         = 'MIT'
+license-files   = ['licence.txt']
+
+[project.scripts]
+vistom = 'vistom.vistom:main'
